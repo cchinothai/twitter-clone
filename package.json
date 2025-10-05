@@ -1,0 +1,22 @@
+{
+  "name": "twitter-clone",
+  "version": "1.0.0",
+  "description": "Node.js Twitter Clone",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cchinothai/twitter-clone.git"
+  },
+  "author": "Cody C",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/cchinothai/twitter-clone/issues"
+  },
+  "homepage": "https://github.com/cchinothai/twitter-clone#readme",
+  "dependencies": {
+    "twitter-api-v2": "^1.27.0"
+  }
+}
